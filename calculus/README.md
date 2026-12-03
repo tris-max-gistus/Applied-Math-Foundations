@@ -9,6 +9,7 @@ These notebooks are for teaching. Students can run them in Google Colab (no setu
 | `2-1_is_the_river_rising.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tris-max-gistus/Applied-Math-Foundations/blob/main/calculus/2-1_is_the_river_rising.ipynb) |
 | `river-1_readings_are_discrete.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tris-max-gistus/Applied-Math-Foundations/blob/main/calculus/river-1_readings_are_discrete.ipynb) |
 | `river-2_fitting_a_model.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tris-max-gistus/Applied-Math-Foundations/blob/main/calculus/river-2_fitting_a_model.ipynb) |
+| `kinematics-chain-rule/arm-1_forward_kinematics.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tris-max-gistus/Applied-Math-Foundations/blob/main/calculus/kinematics-chain-rule/arm-1_forward_kinematics.ipynb) |
 
 In Colab, choose **Runtime ▸ Run all**. The river notebooks fetch their data from this repository automatically, so nothing needs to be uploaded.
 To use your own USGS file, upload it in the Colab **Files** panel (the folder icon), then set `DATA_FILE` in the Settings cell to its name.
@@ -40,6 +41,7 @@ Open a notebook, then choose **Kernel ▸ Restart & Run All**.
 - `2-1_is_the_river_rising.ipynb`: average rate of change, units, and shrinking Δt
 - `river-1_readings_are_discrete.ipynb`: River Project Part 1. Loads gauge data from `data/`, zooms until discreteness is visible, and shows rates computed straight from the data
 - `river-2_fitting_a_model.ipynb`: River Project Part 2. Choose a window, fit a line by hand against a cost meter, reveal the least-squares fit, compare it with a quadratic, test predictions beyond the window, and jump to the biggest sudden change. Theme: every symbolic model has a cost
+- `kinematics-chain-rule/arm-1_forward_kinematics.ipynb`: Docking Arm 1. A two-link arm on the ISS (L = 8.5 m): joint angles → payload position, the arm's reach, and a small turn → a small move compared with the chain-rule prediction. See [kinematics-chain-rule/README.md](kinematics-chain-rule/README.md)
 
 ## Data
 `data/primary-time-series.csv` is the default for both river notebooks. See [data/README.md](data/README.md).

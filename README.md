@@ -11,6 +11,7 @@ Click a badge. Colab opens the notebook in your browser (a free Google account i
 | **2.1 Is the River Rising?** | Average rate of change, units, and what happens as the time window Δt shrinks | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tris-max-gistus/Applied-Math-Foundations/blob/main/calculus/2-1_is_the_river_rising.ipynb) |
 | **River Project, Part 1: Readings Are Discrete** | Load real gauge data, zoom in until the separate readings show, and compute rates straight from the data | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tris-max-gistus/Applied-Math-Foundations/blob/main/calculus/river-1_readings_are_discrete.ipynb) |
 | **River Project, Part 2: Fitting a Model** | Fit a line by hand against a cost meter, compare it with the least-squares fit and a quadratic, and test predictions beyond the window | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tris-max-gistus/Applied-Math-Foundations/blob/main/calculus/river-2_fitting_a_model.ipynb) |
+| **Docking Arm 1: Forward Kinematics** | Steer a two-link robotic arm on the ISS: joint angles in, payload position out. Map the arm's reach and watch a small turn become a small move (the chain rule) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tris-max-gistus/Applied-Math-Foundations/blob/main/calculus/kinematics-chain-rule/arm-1_forward_kinematics.ipynb) |
 
 ### How to use a notebook in Colab
 1. Click the badge for the notebook.
@@ -19,7 +20,7 @@ Click a badge. Colab opens the notebook in your browser (a free Google account i
 4. To keep your own copy, choose **File ▸ Save a copy in Drive**. Changes you make to the shared notebook are not saved.
 
 ## For instructors
-Running the notebooks locally, the notebook format, and how to use your own USGS file are in [calculus/README.md](calculus/README.md).
+Running the notebooks locally, the notebook format, and how to use your own USGS file are in [calculus/README.md](calculus/README.md). The Docking Arm notebooks are described in [calculus/kinematics-chain-rule/README.md](calculus/kinematics-chain-rule/README.md).
 
 ## Data
 The river data are USGS gage-height readings (parameter 00065) for station 13206000, Boise River at Glenwood Bridge, 1 April to 15 May 2026. They are provisional USGS data. Details are in [calculus/data/README.md](calculus/data/README.md).
