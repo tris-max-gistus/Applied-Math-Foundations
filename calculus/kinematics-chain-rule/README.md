@@ -10,6 +10,7 @@ Here the inputs are joint angles and the output is where the payload is.
 | Notebook | What you do | Open |
 |---|---|---|
 | **Docking Arm 1: Forward Kinematics** | Move the arm with two angle sliders, see the right-triangle legs the formula adds, map the arm's reach, and compare a small turn's actual move with the chain-rule prediction | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tris-max-gistus/Applied-Math-Foundations/blob/main/calculus/kinematics-chain-rule/arm-1_forward_kinematics.ipynb) |
+| **Docking Arm 2: Steady Payload, Unsteady Joints** | Drive the payload along a straight path and watch the joint angles; find the joint speeds two ways (the chain rule run backwards, and a shrinking window); see the speeds blow up near a straight arm | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tris-max-gistus/Applied-Math-Foundations/blob/main/calculus/kinematics-chain-rule/arm-2_joint_speeds.ipynb) |
 
 In Colab, choose **Runtime ▸ Run all**, then use the sliders. Nothing needs to be uploaded.
 
